@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Real Snake Game </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="score-board">
+                <p>SCORE: <span id="score">0</span></p>
+                <p class="high-score-text">BEST: <span id="high-score">0</span></p>
+            </div>
+            <div class="gravity-indicator" id="gravity-display">
+                NORMAL GRAVITY
+            </div>
+        </div>
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div id="overlay" class="overlay">
+                <h1 id="overlay-title">REAL SNAKE GAME</h1>
+                <p id="overlay-text">Press Start to initializate the grid.</p>
+                
+                <div class="instructions">
+                    <p><strong>Controls:</strong> Arrow Keys to move <br> <strong>Spacebar:</strong> Pause / Resume</p>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <span class="color-box normal-food"></span>
+                            <span>Points & Speed</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="color-box special-food"></span>
+                            <span>Gravity Shift</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modes-info">
+                   <p><span class="highlight normal-text">NORMAL:</span> Normal snake rules.</p>
+                   <p><span class="highlight anti-text">ANTI:</span> Controls are mirrored.</p>
+                   <p><span class="highlight zero-text">ZERO:</span> Float through walls.</p>
+                </div>
+
+                <button id="start-btn" class="glow-btn">INITIALIZE RUN</button>
+            </div>
+        </div>
+        <div class="controls-bar">
+            <button id="pause-btn" class="glow-btn small-btn" disabled>PAUSE</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
